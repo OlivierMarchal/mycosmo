@@ -70,3 +70,8 @@ convention = "numpy"
 [tool.pytest.ini_options]
 addopts = ["--verbose", "--emoji", "--cov=mycosmo", "--ignore=tests/verify"]
 testpaths = ["tests"]
+
+[tool.uv.workspace]
+members = [
+    "exemple",
+]
